@@ -30,11 +30,7 @@ public class SmallParkingSpot implements ParkingSpot {
     public void parkVehicle(Vehicle vehicle) {
         if(isAvailable()) {
             this.vehicle = vehicle;
-            System.out.println("Parked vehicle " + vehicle + " at parking lot " + this);
-        } else {
-            System.out.println("Unable to park vehicle " + vehicle + " as parking lot is not available at the moment.");
         }
-
     }
 
     @Override
@@ -50,7 +46,7 @@ public class SmallParkingSpot implements ParkingSpot {
     @Override
     public String toString() {
         return "SmallParkingSpot{" +
-                ", number=" + number +
+                "number=" + number +
                 '}';
     }
 }
